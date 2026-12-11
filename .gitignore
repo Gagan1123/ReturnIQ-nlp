@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# Environment secrets
+.env
+*.env
+.env.*
+!.env.example
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+# Model artifacts and datasets
+models/*
+!models/tfidf_returniq.joblib
+!models/baseline_metrics.json
+data/processed/*
+!data/processed/.gitkeep
+# Frontend
+node_modules/
+dist/
+*.tsbuildinfo
+# Reports generated locally
+reports/
